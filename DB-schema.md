@@ -4,6 +4,8 @@ User:
 * login
 * password (hash bcrypt)
 
+В реальной базе к таблице надо будет обращаться по имени public.User (так так User зарезервированное имя в postgres)
+
 Session:
 * token
 * userId
@@ -13,6 +15,7 @@ UserTag:
 * tag
 
 Event:
+* id
 * fblink
 * pointsCost
 * pointsRevenue
